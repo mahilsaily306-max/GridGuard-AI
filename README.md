@@ -121,3 +121,6 @@ Major route groups:
 ## Backlog
 
 See `IMPLEMENTATION_GAP_MATRIX.md` for the full gap audit and remaining feature work.
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
